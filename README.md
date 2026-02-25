@@ -1,31 +1,60 @@
-# 📊Project - Customer Purchase History
+# Project – Customer Purchase History (Excel Dashboard)
 
 ## Project Overview
 
-This Excel project is designed to demonstrate both academic understanding and practical business application of data analysis. The project transforms raw data into a structured, interactive dashboard that highlights key insights for reporting and decision-making.
+This project analyzes customer purchase history using Microsoft Excel and transforms raw transactional data into a structured, interactive dashboard.
+
+The objective is to extract meaningful insights related to customer behavior, purchasing patterns, and overall sales performance to support data-driven decision-making.
+
+---
 
 ## Project Objectives
 
-* Apply Excel concepts learned through coursework in a practical scenario
-* Clean, organize, and analyze data efficiently
-* Use formulas and pivot tables to generate meaningful summaries
-* Present insights using professional dashboard visuals
+* Analyze customer purchase trends and buying behavior
+* Clean and structure raw data for accurate reporting
+* Generate summarized insights using pivot tables and formulas
+* Design a clear and professional dashboard for stakeholder reporting
+
+---
 
 ## Methodology
 
-* Data preparation and structuring
-* Use of Excel functions and calculations
-* Data aggregation through pivot tables
-* Dashboard creation using charts and formatted layouts
+* Data cleaning and formatting
+* Structured data organization
+* Use of Excel formulas for calculations and derived metrics
+* Pivot table creation for aggregation and summarization
+* Dashboard development using charts and structured layouts
 
-## Tools Used
+---
+
+## Tools & Techniques Used
 
 * Microsoft Excel
+* Pivot Tables
+* Data Cleaning & Formatting
+* Analytical Functions & Calculations
+* Dashboard Design Best Practices
 
-## Outcome
+---
 
-The final dashboard provides a clear, professional view of data insights, suitable for academic evaluation as well as business analysis use cases.
+## Key Outcomes
 
+* Clear visibility into customer purchase patterns
+* Identification of high-value customers
+* Structured summary of sales performance
+* Professional dashboard layout for reporting purposes
 
-This version makes your project look **serious, well-thought-out, and high quality**.
-If you want, I can **slightly tailor it for your internship/Business Analyst profile** without making it longer.
+---
+
+## Conclusion
+
+This project demonstrates practical Excel-based data analysis skills, including data preparation, aggregation, and dashboard creation. It reflects the ability to convert raw data into structured insights aligned with business reporting needs.
+
+---
+
+## Author
+
+Rajvi Trivedi
+Data Analyst | Business Analyst
+
+---
